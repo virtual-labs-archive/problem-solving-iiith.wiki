@@ -1,1 +1,1 @@
-Welcome to the problem-solving-iiith wiki!
+ problem-solving-iiith wiki!
